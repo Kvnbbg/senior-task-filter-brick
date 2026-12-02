@@ -1,0 +1,22 @@
+{
+  "name": "senior-task-filter-brick",
+  "version": "1.0.0",
+  "description": "Senior-level strictly typed Task Filter component - anti vibe coding",
+  "private": true,
+  "scripts": {
+    "test": "jest --coverage --passWithNoTests=false",
+    "test:watch": "jest --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/react": "^18.3.3",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.5.4",
+    "react": "^18.3.1"
+  },
+  "dependencies": {
+    "react": "^18.3.1"
+  }
+}
